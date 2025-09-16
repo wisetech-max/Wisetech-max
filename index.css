@@ -1,0 +1,90 @@
+#header {
+    margin-bottom: 15px;
+    background-color: rgb(51, 51, 51);
+    color: white;
+    padding: 10px;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    font-weight: 400;
+    padding: 16px 10px;
+    line-height: 2;
+}
+
+.card {
+    box-sizing: border-box;
+}
+
+.main {
+    background-color: rgb(244, 244, 244);
+    color: black;
+    border: 1px solid rgb(219, 214, 214);
+    padding: 20px;
+    width: 800px;
+    font-family: sans-serif;
+}
+
+.main p {
+    line-height: 1.6;
+}
+
+.link{
+   padding-left: 290px; 
+}
+
+.card-one {
+    box-sizing: border-box;
+    background-color: rgb(244, 244, 244);
+    border: 1px solid rgb(219, 214, 214);
+    font-family: sans-serif;
+    float: right;
+    margin-top: -535px;
+    width: 29%;
+    height: 415px;
+    padding: 20px  10px;
+    text-align: left;
+}
+
+.card-one h3 {
+    padding-left: 10px;
+}
+
+.card-one p {
+    padding-left: 10px;
+}
+
+nav ul.menu {
+    list-style: none;
+    padding-left: 10px;
+}
+
+.section h2 {
+    font-family: sans-serif;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.section h3 {
+    margin-bottom: 0;
+    font-weight: 600px;
+    font-family: sans-serif;
+}
+
+.section p {
+    line-height: 1.6;
+    font-weight: 500;
+    font-size: large;
+    font-family: sans-serif;
+}
+
+.footer {
+    background-color: rgb(51, 51, 51);
+    color: white;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    padding: 30px;
+    margin-bottom: 0;
+    padding-bottom: 20px;
+    margin-top: px;
+    font-family: sans-serif;
+}
